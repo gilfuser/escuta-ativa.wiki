@@ -10,7 +10,28 @@ Num segundo momento organizo tudo isso e deixo mais amigável à leitura e consu
 ### Arduino
 Instalar IDE do Arduino https://www.arduino.cc/
 
-#### Adicionar board 
+#### Configurar seu Arduino IDE
+
+Em Arquivo/Preferências vá em *URLs adicionais de Gerenciadores de Placas:* e insira a URL abaixo
+`http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+
+Em Ferramentas/Placas/Gerenciador de Placas busque por `ESP8266` e instale `ESP8266 Community`
+
+Em Ferramentas/Placas selecione NodeMCU_xxxxxxxxx
+
+
+#### Adicionar board
+
+#### Bibliotecas
+
+##### OSC
+https://github.com/CNMAT/OSC
+WiFi
+Adafuit_Neopixel
+Copiar do repositorio para a pasta de bibliotecas
+I2Cdev
+I2Cdevlib-MPU5060
+
 
 Drivers: 
 node mcu
